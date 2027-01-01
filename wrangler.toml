@@ -1,0 +1,9 @@
+name = "z-day-survival-audit"
+pages_build_output_dir = "dist"
+compatibility_date = "2027-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "zday-db"
+database_id = "REPLACE_WITH_PRODUCTION_D1_DATABASE_ID"
+migrations_dir = "migrations"

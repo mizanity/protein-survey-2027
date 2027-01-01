@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local Wrangler development. Never use production secrets here.
+ADMIN_EXPORT_TOKEN=replace-with-a-local-only-token
+TURNSTILE_SECRET_KEY=replace-with-a-local-only-turnstile-secret
+IP_HASH_SALT=replace-with-a-local-only-random-salt
